@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "704647239407",
+    "project_id": "fir-kotlin-97d85",
+    "storage_bucket": "fir-kotlin-97d85.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:704647239407:android:e8ca357f00f7da62b22d1a",
+        "android_client_info": {
+          "package_name": "com.example.pertemuan14"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLDJxFzn6spxLqfhK2oW0y4xG8ZvnVBVw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
